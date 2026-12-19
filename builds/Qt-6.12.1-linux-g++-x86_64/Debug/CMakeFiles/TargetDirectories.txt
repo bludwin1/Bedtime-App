@@ -1,9 +1,0 @@
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/BedtimeApp.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/edit_cache.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/rebuild_cache.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/list_install_components.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/install.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/install/local.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/install/strip.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/BedtimeApp_autogen_timestamp_deps.dir
-/home/bludwin/Documents/Programming/C++/BedtimeApp/builds/Qt-6.12.1-linux-g++-x86_64/Debug/CMakeFiles/BedtimeApp_autogen.dir
